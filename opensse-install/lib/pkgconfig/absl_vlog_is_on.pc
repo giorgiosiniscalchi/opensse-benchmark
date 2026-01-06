@@ -1,0 +1,12 @@
+prefix=C:/Users/g.siniscalchi/Desktop/Tesi/PoC/opensse-benchmark/opensse-install
+exec_prefix=${prefix}
+libdir=C:/Users/g.siniscalchi/Desktop/Tesi/PoC/opensse-benchmark/opensse-install/lib
+includedir=C:/Users/g.siniscalchi/Desktop/Tesi/PoC/opensse-benchmark/opensse-install/include
+
+Name: absl_vlog_is_on
+Description: Abseil vlog_is_on library
+URL: https://abseil.io/
+Version: 20250512
+Requires: absl_absl_vlog_is_on = 20250512
+Libs: -L${libdir}  
+Cflags: -I${includedir} -DNOMINMAX
