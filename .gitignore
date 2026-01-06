@@ -27,3 +27,8 @@ __pycache__/
 
 # Temp
 *.tmp
+
+# Dependencies
+opensse-deps/
+opensse-install/
+opensse-schemes/
